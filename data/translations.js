@@ -50,6 +50,7 @@ export const TRANSLATIONS = {
         'projects.demo': 'Ver demo',
         'projects.code': 'Código',
         'projects.empty': 'Próximamente habrá proyectos aquí.',
+        'projects.soon': 'Próximamente habrá proyectos más completos. Ahora mismo estoy trabajando en el desarrollo de una web y una aplicación de manera profesional.',
 
         'edu.title': 'Formación',
         'edu.dam.title': 'Desarrollo de Aplicaciones Multiplataforma (DAM)',
@@ -106,6 +107,7 @@ export const TRANSLATIONS = {
         'projects.demo': 'Live demo',
         'projects.code': 'Code',
         'projects.empty': 'Projects coming soon.',
+        'projects.soon': 'More complete projects coming soon. I am currently working on developing a website and an app professionally.',
 
         'edu.title': 'Education',
         'edu.dam.title': 'Multiplatform Application Development (DAM)',
