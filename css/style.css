@@ -477,6 +477,12 @@ svg.fill {
     color: var(--text-muted);
 }
 
+.projects-note {
+    margin-top: 28px;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
 /* Formación */
 .timeline {
     position: relative;
